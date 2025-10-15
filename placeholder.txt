@@ -1,0 +1,1 @@
+Pasta classes para recursos preparados durante build.
